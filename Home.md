@@ -26,8 +26,8 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * Read-write-Execute : for a particular file 
 * r - read permission, w - write permission, x - execute permission - - no permission
 * drwxr-x--- : d specifies directory if it is (-) then its not directory,rwx - then user can perform all steps,then r-x - onlyread and execute,--- can do any operation - other users
-* chmod : we can change 
-
+* chmod : we can change - two ways - absolute mode and symbolic mode
+* absolute mode
 0 - no permission - ---
 
 1 - execute - --x
@@ -44,6 +44,8 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 
 7 - read+write+execute - rwx
 
-* chmod 764 test - rwxrw-r-- permission will set 
+* chmod 764 test - rwxrw-r-- permission will set
+
+* symbolic mode : +  add permission, - remove permission, = sets permission and override the permission set earlier
 
 
