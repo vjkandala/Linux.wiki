@@ -17,3 +17,4 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * rm fileName : removes the file
 * mv filename newfileName 
 * sudo mv filename newfileName : sudo is super user, retains 15 min for that terminal session
+* mkdir directoryname 
