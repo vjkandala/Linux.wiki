@@ -44,4 +44,6 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 
 7 - read+write+execute - rwx
 
+* chmod 764 test - rwxrw-r-- permission will set 
+
 
