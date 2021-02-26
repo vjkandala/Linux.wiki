@@ -11,3 +11,4 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * cd /tmp/vijay/ : move to vijay directory under tmp folder 
 * cd .. : move to tmp directory
 * ls - list all files in the current directory 
+* ls -al : Display all files
