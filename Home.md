@@ -22,5 +22,8 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * man ls : helps regarding information about ls
 * history : displays all the history details
 * clear : clear the command 
-* 
+* There are three types of user : user(owner of the file), user group, other users
+* Read-write-Execute : for a particular file 
+* r - read permission, w - write permission, x - execute permission - - no permission
+* drwxr-x--- : d specifies directory if it is (-) then its not directory,rwx - then user can perform all steps,then r-x - onlyread and execute,--- can do any operation - other users
 
