@@ -47,5 +47,6 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * chmod 764 test - rwxrw-r-- permission will set
 
 * symbolic mode : +  add permission, - remove permission, = sets permission and override the permission set earlier
+* chmod o=rwx test : other set rwx permission, g+x - group has execute permision, u-r - user removed read permission
 
 
