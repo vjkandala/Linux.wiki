@@ -14,3 +14,4 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * ls -al : Display all files
 * cat > test : creates and allows to add connect file,ctr+D is come out
 * cat test test2 > test3 : merge test,test2 and put content in test3
+* rm fileName : removes the file
