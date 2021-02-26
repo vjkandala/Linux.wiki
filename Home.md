@@ -3,4 +3,6 @@ https://www.youtube.com/watch?v=_TlK0-5EJ-Y&ab_channel=Guru99
 https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35ZjN&ab_channel=Guru99
 
 * Kernal is heart of any operating system - mainly responsible to let communicate with hardware with the software
-* terminal - to open terminal its like cmd in windows
+* terminal - to open terminal(ctrl+alt+t) its like cmd in windows
+* vijay@localhost:~$ - $ specifies regular user, # specifies root user
+* pwd - print working directory
