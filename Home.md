@@ -16,5 +16,11 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * cat test test2 > test3 : merge test,test2 and put content in test3
 * rm fileName : removes the file
 * mv filename newfileName 
+* rmdir : removes the directory, even removes files under this directory
 * sudo mv filename newfileName : sudo is super user, retains 15 min for that terminal session
 * mkdir directoryname 
+* man ls : helps regarding information about ls
+* history : displays all the history details
+* clear : clear the command 
+* 
+
