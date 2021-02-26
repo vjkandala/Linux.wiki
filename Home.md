@@ -6,3 +6,7 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * terminal - to open terminal(ctrl+alt+t) its like cmd in windows
 * vijay@localhost:~$ - $ specifies regular user, # specifies root user
 * pwd - print working directory
+* cd ~(tilt) : move to home directory
+* cd / : move to root directory
+* cd /tmp/vijay/ : move to vijay directory under tmp folder 
+* cd .. : move to tmp directory
