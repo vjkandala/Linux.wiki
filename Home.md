@@ -29,12 +29,19 @@ https://www.youtube.com/watch?v=xRX6ZI_P-LA&list=PLckPQEKYlbxebubMWdjcGR7K_ukm35
 * chmod : we can change 
 
 0 - no permission - ---
+
 1 - execute - --x
+
 2 - write - -w-
+
 3 - execute+write - -wx
+
 4 - read - r--
+
 5 - read+execute - r-x
+
 6 - read+write - rw-
+
 7 - read+write+execute - rwx
 
 
